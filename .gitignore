@@ -1,0 +1,11 @@
+*.rar
+*.png
+*.jpg
+*.jpeg
+*.csv
+~$*
+.DS_Store
+scratch/
+inventory*
+mapping*
+*report*.md
